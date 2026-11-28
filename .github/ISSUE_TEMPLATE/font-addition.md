@@ -13,4 +13,8 @@ Information we need about new fonts:
 - Where did you find it? Preferably the website of the creator of the font.
 - Where can we download it?
 - What's the license?
+
+Note that we do not accept monospace conversions of existing proportional fonts,
+unless done by the original creator. 
+Nor do we accept recreations of existing commercial fonts.
 -->

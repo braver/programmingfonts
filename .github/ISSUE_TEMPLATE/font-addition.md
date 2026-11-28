@@ -16,5 +16,5 @@ Information we need about new fonts:
 
 Note that we do not accept monospace conversions of existing proportional fonts,
 unless done by the original creator. 
-Nor do we accept recreations of existing commercial fonts.
+Nor do we accept re-creations of existing commercial fonts.
 -->

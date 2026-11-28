@@ -253,10 +253,6 @@
 @font-face { font-family: "iosevka-slab-extended"; font-weight: bold; font-style: normal; src: url("./resources/iosevka-slab-extended/iosevka-slab-extended-bold.woff2"); }
 @font-face { font-family: "iosevka-slab-extended"; font-weight: normal; font-style: italic; src: url("./resources/iosevka-slab-extended/iosevka-slab-extended-italic.woff2"); }
 @font-face { font-family: "iosevka-slab-extended"; font-weight: bold; font-style: italic; src: url("./resources/iosevka-slab-extended/iosevka-slab-extended-bold-italic.woff2"); }
-@font-face { font-family: "ioskeley"; font-weight: normal; font-style: normal; src: url("./resources/ioskeley/ioskeley.woff2"); }
-@font-face { font-family: "ioskeley"; font-weight: bold; font-style: normal; src: url("./resources/ioskeley/ioskeley-bold.woff2"); }
-@font-face { font-family: "ioskeley"; font-weight: normal; font-style: italic; src: url("./resources/ioskeley/ioskeley-italic.woff2"); }
-@font-face { font-family: "ioskeley"; font-weight: bold; font-style: italic; src: url("./resources/ioskeley/ioskeley-bold-italic.woff2"); }
 @font-face { font-family: "jetbrainsmono"; font-weight: normal; font-style: normal; src: url("./resources/jetbrainsmono/jetbrainsmono.woff2"); }
 @font-face { font-family: "jetbrainsmono"; font-weight: bold; font-style: normal; src: url("./resources/jetbrainsmono/jetbrainsmono-bold.woff2"); }
 @font-face { font-family: "jetbrainsmono"; font-weight: normal; font-style: italic; src: url("./resources/jetbrainsmono/jetbrainsmono-italic.woff2"); }

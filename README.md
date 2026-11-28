@@ -109,12 +109,17 @@ For "the world's biggest collection of classic text mode fonts, system fonts and
 
 The PICO-8 project combines and tweaks several fonts for PICO-8 programming: https://github.com/juanitogan/p8-programming-fonts
 
-### Monospace conversions
+### Conversions and re-creations
 
-We won't add conversions of existing proportional fonts (see [full explanation](https://github.com/braver/programmingfonts/issues/246#issuecomment-7245449786)). They are however at times very well done and interesting. Some examples:
+We won't add conversions of existing proportional fonts (see [full explanation](https://github.com/braver/programmingfonts/issues/246#issuecomment-7245449786)), i.e. "monospacification" . They are however at times very well done and interesting. Some examples:
 
 - Garamonto Code: https://rizese.github.io/garamonto-code/ ([original](https://fonts.google.com/specimen/EB+Garamond))
 - Luciole Mono: https://scriptor-pro.github.io/luciole-mono/ ([original](https://luciole-vision.com))
+
+Similarly, we won't add open source (typically Iosevka-based) fonts that are meant to very closely re-create commercially available fonts (see [full explanation](https://github.com/braver/programmingfonts/pull/239#issuecomment-6424919864)). Examples:
+
+- Hari Mono: https://zorinto.com/hari-mono/ ([Berkeley Mono](https://usgraphics.com/products/berkeley-mono))
+- Ioskeley Mono: https://ahatem.github.io/IoskeleyMono/ (also [Berkeley Mono](https://usgraphics.com/products/berkeley-mono))
 
 ## All the fonts
 
@@ -218,7 +223,6 @@ We won't add conversions of existing proportional fonts (see [full explanation](
 - [Iosevka Extended](http://be5invis.github.io/Iosevka/) _SIL OFL_ ([view](https://www.programmingfonts.org/#iosevka-extended))
 - [Iosevka Slab](http://be5invis.github.io/Iosevka/) _SIL OFL_ ([view](https://www.programmingfonts.org/#iosevka-slab))
 - [Iosevka Slab Extended](http://be5invis.github.io/Iosevka/) _SIL OFL_ ([view](https://www.programmingfonts.org/#iosevka-slab-extended))
-- [Ioskeley Mono](https://github.com/ahatem/IoskeleyMono) _SIL OFL_ ([view](https://www.programmingfonts.org/#ioskeley))
 - [JetBrains Mono](https://www.jetbrains.com/lp/mono/) _SIL OFL_ ([view](https://www.programmingfonts.org/#jetbrainsmono))
 - [JuliaMono](https://juliamono.netlify.app) _SIL OFL_ ([view](https://www.programmingfonts.org/#julia-mono))
 - [Latin Modern Mono](http://www.gust.org.pl/gust/projects/e-foundry/latin-modern) _GUST font license_ ([view](https://www.programmingfonts.org/#latin-modern))

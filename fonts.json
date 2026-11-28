@@ -2359,41 +2359,6 @@
         },
         "huge": true
     },
-    "ioskeley": {
-        "added": "2025-09-20",
-        "author": "Ahmed Hatem",
-        "description": "Iosevka configuration to mimic the look and feel of Berkeley Mono as closely as possible.",
-        "license": "SIL OFL",
-        "ligatures": true,
-        "name": "Ioskeley Mono",
-        "rendering": "vector",
-        "style": "sans",
-        "variants": [
-            "bold-italic",
-            "bold",
-            "extrabold-italic",
-            "extrabold",
-            "italic",
-            "light-italic",
-            "light",
-            "medium-italic",
-            "medium",
-            "semibold-italic",
-            "semibold",
-            "regular"
-        ],
-        "website": "https://github.com/ahatem/IoskeleyMono",
-        "year": 2025,
-        "zerostyle": "dotted",
-        "glyphs": 11552,
-        "characters": 7515,
-        "languages": {
-            "Latin": 553,
-            "Cyrillic": 92,
-            "Greek": 3,
-            "Armenian": 2
-        }
-    },
     "jetbrainsmono": {
         "added": "2020-01-15",
         "author": "Philipp Nurullin, Konstantin Bulenkov",

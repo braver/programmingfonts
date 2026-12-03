@@ -10,7 +10,7 @@ Any other use of this font is governed by the Dharma Type End User License Agree
 
 Dharma Type - License
 
-THE END USER LICENSE AGREEMENT (EULA) v.2018.11.01.
+THE END USER LICENSE AGREEMENT (EULA) v.2026.12.01.1
 
 Source: https://dharmatype.com/license
 
@@ -20,29 +20,29 @@ Please read this legal agreement (the "EULA", "License" or "Agreement") between 
 
 B. GRANT OF LICENSE
 
-This Dharma Type font, the design of the font embodied in it and the name of the font are the exclusive property of Dharma Type, and all rights not granted to you herein are specifically reserved to Dharma Type. This font is licensed, not sold to you, and this license does not transfer any right in the designs produced by the font, or in the font itself. The font and all copies made of it remain the property of Dharma Type. You are granted the non-exclusive, terminable and nontransferable right to use the font. The use of the font must be in accordance with the following terms and conditions.
+This Dharma Type font, the design of the font embodied in it and the name of the font are the exclusive property of Dharma Type, and all rights not granted to you herein are specifically reserved to Dharma Type. This font is licensed, not sold, to you, and this license does not transfer any right in the designs produced by the font, or in the font itself. The font and all copies made of it remain the property of Dharma Type. You are granted the non-exclusive, terminable and nontransferable right to use the font. The use of the font must be in accordance with the following terms and conditions.
 
 C. INSTALLATION AND NUMBER OF USERS
 
-The maximum number of simultaneous users and installable devices (workstation and laptop, or portable device used as a substitute for a workstation type computer) is specified when the font was purchased by the licensee. The default number of both are five (5). All users must belong to the same company or household purchasing the font. You may install and use the font on a single file server for use on a single local area network ("LAN") provided that the use of the font is limited to the users and the number of users authorized under this agreement.
+The maximum number of simultaneous users and installable devices (workstations and laptops, or portable devices used as a substitute for a workstation-type computer) is specified when the font was purchased by the licensee. The default number for both is five (5). All users must belong to the same company or household that purchased the font. You may install and use the font on a single file server for use on a single local area network ("LAN") provided that the use of the font is limited to the users and the number of users authorized under this agreement.
 
 D. MULTI-USER LICENSE
 
-Additional licensing is required if the font is being used by or being installed on more than the authorized number of users or devices as specified when the font was purchased. It is able to purchase multi-user license through most distributers at a discounted price.
+Additional licensing is required if the font is being used by or being installed on more than the authorized number of users or devices as specified when the font was purchased. You can purchase a multi-user license through most distributors at a discounted price.
 
 E. PERMISSIONS AND RESTRICTIONS
 
 E1 – USE OF THE FONT
 
-You may use the font in the creation of static images, vector outlines, bitmaps and graphic files (e.g. GIF, JPG, PNG) for your personal and professional use in printings such as, but not limited to, book cover, logos, letterheads, business cards, business forms, banners, presentations, and artwork on clothes, toys and packaging that you or your clients are selling. And you may also use in the creation of rasterized images for web sites.
+You may use the font in the creation of static images, vector outlines, bitmaps and graphic files (e.g. GIF, JPG, PNG) for your personal and professional use in printed materials such as, but not limited to, book covers, logos, letterheads, business cards, business forms, banners, presentations, and artwork on clothes, toys and packaging that you or your clients are selling. You may also use it in the creation of rasterized images for web sites.
 
 E2 – THIRD PARTIES
 
-You may provide the font to a graphic designer, web designer, software designer, printer or other service bureau that is working on your behalf only if they agree to use the font exclusively for your work, agree to the terms of this license, and retain no copies of the font on completion of the work or purchase their own license for continued use of the font. You may not provide the font to these parties for any other purpose. You may not provide the font nor make it accessible to any other third parties.
+You may provide the font to a graphic designer, web designer, software designer, printer or other service bureau who is working on your behalf only if they agree to use the font exclusively for your work, agree to the terms of this license, and retain no copies of the font on completion of the work or purchase their own license for continued use of the font. You may not provide the font to these parties for any other purpose. You may not provide the font nor make it accessible to any other third parties.
 
 E3 – MODIFICATIONS
 
-You may import characters from the font as graphical objects into a drawing program and modify such graphical objects. You may modify the font solely for your own use. The modified font will be covered by the terms of this agreement. You may convert the font to other font format such as TTF and PS solely for your own use. The converted font will be covered by the terms of this agreement. The modified or converted font may not be sold or distributed. Under no circumstances will Dharma Type be responsible to any end user, whether licensed, authorized or not, for the performance of any user modified or converted font nor will Dharma Type support any user modified or converted font. Converting to web font format such as WOFF and EOT or using TTF with @font-face linking is not allowed. You may purchase web font license and can be provided web font service from most of distributors.
+You may import characters from the font as graphical objects into a drawing program and modify such graphical objects. You may modify the font solely for your own use. The modified font will be covered by the terms of this agreement. You may convert the font to other font formats such as TTF and PS solely for your own use. The converted font will be covered by the terms of this agreement. The modified or converted font may not be sold or distributed. Under no circumstances will Dharma Type be responsible to any end user, whether licensed, authorized or not, for the performance of any user modified or converted font nor will Dharma Type support any user modified or converted font. Converting the font into web font formats such as WOFF and EOT, or using TTF with @font-face linking, is not allowed. You may purchase a web font license, and web font services are available, from most distributors.
 
 E4 – BACK-UP
 
@@ -50,11 +50,11 @@ You may make a single back-up copy of the font for archival purposes only. Upon 
 
 E5 – DOCUMENT EMBEDDING
 
-You may embed the font into PDF files provided that "subsetting" is employed to minimize as far as possible the number of the font characters being embedded and the document created is set to "Print and Preview" so that they cannot be edited, altered, enhanced or modified in any way or by any person other than an authorized user. You may also embed the font into other electronic documents (such as, but not limited to, MS Word, MS Powerpoint files and Flash) in "Print and Preview" format only. Editable embedding may requires an additional licensing for each recipient of the document and font files.
+You may embed the font into PDF files provided that "subsetting" is employed to minimize as far as possible the number of the font characters being embedded and the document created is set to "Print and Preview" so that they cannot be edited, altered, enhanced or modified in any way or by any person other than an authorized user. You may also embed the font into other electronic documents (such as, but not limited to, MS Word, MS Powerpoint files and Flash) in "Print and Preview" format only. Editable embedding may require additional licensing for each recipient of the document and font files.
 
 E6 – WEB EMBEDDING
 
-Additional licensing is required in order to convert the font into any web font format (such as WOFF and EOT) for the purpose of embedding the font into internet web sites. You may purchase web font license and available web font cloud service from our partners.
+Additional licensing is required in order to convert the font into any web font format (such as WOFF and EOT) for the purpose of embedding the font into internet web sites. You may purchase a web font license, and web font cloud services are available, from our partners.
 
 E7 – ePUB OR E-BOOK EMBEDDING
 
@@ -62,44 +62,40 @@ Additional licensing is required in order to embed the font into commercial elec
 
 E8 – SOFTWARE EMBEDDING
 
-Additional licensing is required in order to embed the font into softwares. (But you don't need this additional license to use the font as a static images in the software such as jpg, png.) Additional licensing is required in order to use the font as a part of server or browser-based software or service/product that can be editable, or available by the end user (e.g. graphics editing program such as Adobe CS or online personalized service such as a greeting card or a Flash game which can input user name by the font or screen display for unspecific purpose.)
+Additional licensing is required in order to embed the font into software. (But you don't need this additional license to use the font as static images in the software, such as JPG or PNG.) Additional licensing is required in order to use the font as a part of server-based or browser-based software or service/product that can be edited, or made available to, the end user (e.g. a graphics editing program such as Adobe CS, an online personalized service such as a greeting card or a Flash game in which users can input their names using the font, or screen display for unspecified purposes.)
 
 E9 – LETTERFORM PRODUCTS
 
-Additional licensing is required in order to use the font for a commercial product as the principal design element such as, but not limited to, stamps, magnets, stickers, stencil kits or digital product (e.g. clip arts, templates).
+Additional licensing is required in order to use the font for a commercial product as the principal design element such as, but not limited to, stamps, magnets, stickers, stencil kits or digital products (e.g. clip art, templates).
 
 E10 – PERSONALIZED PRODUCTS
 
-Additional licensing is required in order to use the font for personalized commercial products you or your customer sell using the font as a resource to create such as, but not limited to, individually customized T-shirts, greeting cards, mugs, stamps, stickers, invitations.
+Additional licensing is required in order to use the font for personalized commercial products that you or your customers sell and that are created using the font as a resource, such as, but not limited to, individually customized T-shirts, greeting cards, mugs, stamps, stickers, invitations.
 
 F. PROHIBITIONS
 
-You may not give away, resell nor distribute the font through any medium for a reason other than listed above unless you have written authorization from us to be a Dharma Type distributor. You may not upload the font to public internet server nor make the font available for download except by licensed users for a reason other than listed above.
+You may not give away, resell or distribute the font through any medium for any reason other than those listed above unless you have written authorization from us to be a Dharma Type distributor. You may not upload the font to a public internet server nor make the font available for download by anyone other than licensed users, except as permitted in the exceptions listed above.
 
 G. TERMINATION
 
-This agreement is effective until terminated. This agreement will terminate automatically without notice from Dharma Type if you fail to comply with any provision contained herein. Upon termination, you must destroy all copies, modified copies of the font.
+This agreement is effective until terminated. This agreement will terminate automatically without notice from Dharma Type if you fail to comply with any provision contained herein. Upon termination, you must destroy all copies, including modified copies, of the font.
 
 H. DISCLAIMER AND LIMITED WARRANTY
 
-Dharma Type warrants the font to be free from defects in materials and workmanship under normal use for a period of thirty (30) days from the date of delivery as shown on your receipt. Dharma Type's entire liability and your exclusive remedy as to defective font shall be, at Dharma Type's option, either return of purchase price or replacement of any such product that is returned to Dharma Type with a copy of the invoice or send a new version of the font.
+Dharma Type warrants the font to be free from defects in materials and workmanship under normal use for a period of thirty (30) days from the date of delivery as shown on your receipt. Dharma Type's entire liability and your exclusive remedy as to a defective font shall be, at Dharma Type's option, either a refund of the purchase price, replacement of any such product that is returned to Dharma Type with a copy of the invoice, or a new version of the font.
 
 Dharma Type shall have no responsibility to replace the font or refund the purchase price if failure results from accident, abuse or misapplication, or if any fonts are lost or damaged due to theft, fire, or negligence. Any replacement product will be warranted for thirty (30) days. This warranty gives you specific legal rights. You may have other rights, which vary from state to state.
 
-Except as expressly provided above, the product, is provided "as is". Neither Dharma type nor the distributor makes any warranty of any kind, either expressed or implied, including, but not limited to the implied warranties of merchantability and fitness for a particular purpose.
+Except as expressly provided above, the product is provided "as is". Neither Dharma Type nor the distributor makes any warranty of any kind, either express or implied, including, but not limited to the implied warranties of merchantability and fitness for a particular purpose.
 
 The entire risk as to the quality and performance of the product rests upon you. Neither Dharma Type nor the distributor warrants that the functions contained in the product will meet your requirements or that the operation of the font will be uninterrupted or error free.
 
-Neither Dharma type nor the distributor shall be liable for any direct, indirect, consequential, or incidental damages (including damages from loss of business profits, business interruption, loss of business information, and the like) arising out of the use of or inability to use the font even if distributor or the foundry has been advised of the possibility of such damages.
+Neither Dharma Type nor the distributor shall be liable for any direct, indirect, consequential, or incidental damages (including damages from loss of business profits, business interruption, loss of business information, and the like) arising out of the use of or inability to use the font even if distributor or the foundry has been advised of the possibility of such damages.
 
 I. COPYRIGHT
 
-The font is copyrighted and contain proprietary information and trade secrets belonging to Dharma Type. Unauthorized copying of the font even if modified, merged, or included with other software is expressly forbidden. You may be held legally responsible for any infringement of Dharma Type's intellectual property rights that is caused or encouraged by your failure to abide by the terms of this agreement.
+The font is copyrighted and contains proprietary information and trade secrets belonging to Dharma Type. Unauthorized copying of the font even if modified, merged, or included with other software is expressly forbidden. You may be held legally responsible for any infringement of Dharma Type's intellectual property rights that is caused or encouraged by your failure to abide by the terms of this agreement.
 
 J. GOVERNING LAW
 
 This EULA will be governed by the laws in force in Japan.
-
-This End User License Agreement (EULA) applies to fonts purchased directly from us after November 2018.
-
-If you purchase fonts through third-party shops, their respective licenses will apply.

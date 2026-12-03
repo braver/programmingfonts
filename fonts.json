@@ -358,6 +358,32 @@
             "Greek": 1
         }
     },
+    "best-choice": {
+        "added": "2026-12-03",
+        "author": "Ryoichi Tsunekawa",
+        "description": "Best Choice is a next-generation monospaced font family designed specifically for development, programming, coding, and tabular layouts.",
+        "license": "commercial",
+        "ligatures": false,
+        "name": "Best Choice",
+        "rendering": "vector",
+        "style": "sans",
+        "variants": [
+            "regular",
+            "italic",
+            "bold",
+            "bold-italic",
+            "medium",
+            "medium-italic"
+        ],
+        "website": "https://www.monospacedfonts.com/",
+        "year": 2021,
+        "zerostyle": "dotted",
+        "glyphs": 418,
+        "characters": 352,
+        "languages": {
+            "Latin": 316
+        }
+    },
     "bigblue-terminal": {
         "added": "2022-02-18",
         "author": "VileR",
@@ -545,6 +571,30 @@
             "Greek": 1
         }
     },
+    "calling-code": {
+        "added": "2026-12-03",
+        "author": "Ryoichi Tsunekawa",
+        "description": "Calling Code is a versatile and stylish monospaced font designed for coding and tabular layouts. It brings a refreshing touch to the traditionally rigid world of monospaced typefaces.",
+        "license": "commercial",
+        "ligatures": false,
+        "name": "Calling Code",
+        "rendering": "vector",
+        "style": "sans",
+        "variants": [
+            "regular",
+            "italic",
+            "bold",
+            "bold-italic"
+        ],
+        "website": "https://www.monospacedfonts.com/",
+        "year": 2017,
+        "zerostyle": "dotted",
+        "glyphs": 412,
+        "characters": 344,
+        "languages": {
+            "Latin": 316
+        }
+    },
     "camingocode": {
         "added": "2016-02-27",
         "author": "Jan Fromm",
@@ -706,6 +756,32 @@
             "Latin": 538,
             "Cyrillic": 87,
             "Greek": 2
+        }
+    },
+    "code-saver": {
+        "added": "2026-12-03",
+        "author": "Ryoichi Tsunekawa",
+        "description": "Code Saver is a modern monospaced font family designed specifically for coding and tabular layouts, combining clarity, efficiency, and fresh design sensitivity.",
+        "license": "commercial",
+        "ligatures": false,
+        "name": "Code Saver",
+        "rendering": "vector",
+        "style": "sans",
+        "variants": [
+            "regular",
+            "italic",
+            "bold",
+            "bold-italic",
+            "medium",
+            "medium-italic"
+        ],
+        "website": "https://www.monospacedfonts.com/",
+        "year": 2018,
+        "zerostyle": "slashed",
+        "glyphs": 413,
+        "characters": 347,
+        "languages": {
+            "Latin": 314
         }
     },
     "comic-mono": {
@@ -1058,6 +1134,32 @@
         "characters": 434,
         "languages": {
             "Latin": 106
+        }
+    },
+    "debugger": {
+        "added": "2026-12-03",
+        "author": "Ryoichi Tsunekawa",
+        "description": "Debugger is a futuristic, scientific, and digital-inspired monospaced font family, crafted for the next generation of development, programming, coding, and data presentation.",
+        "license": "commercial",
+        "ligatures": false,
+        "name": "Debugger",
+        "rendering": "vector",
+        "style": "sans",
+        "variants": [
+            "regular",
+            "italic",
+            "bold",
+            "bold-italic",
+            "medium",
+            "medium-italic"
+        ],
+        "website": "https://www.monospacedfonts.com/",
+        "year": 2022,
+        "zerostyle": "slashed",
+        "glyphs": 395,
+        "characters": 349,
+        "languages": {
+            "Latin": 316
         }
     },
     "dejavu": {
@@ -3858,6 +3960,32 @@
         "characters": 1086,
         "languages": {
             "Latin": 294
+        }
+    },
+    "senpai-coder": {
+        "added": "2026-12-03",
+        "author": "Ryoichi Tsunekawa",
+        "description": "Senpai Coder is a typewriter-inspired monospaced font family designed specifically for development, programming, coding, and tabular layouts.",
+        "license": "commercial",
+        "ligatures": false,
+        "name": "Senpai Coder",
+        "rendering": "vector",
+        "style": "sans",
+        "variants": [
+            "regular",
+            "italic",
+            "bold",
+            "bold-italic",
+            "medium",
+            "medium-italic"
+        ],
+        "website": "https://www.monospacedfonts.com/",
+        "year": 2022,
+        "zerostyle": "slashed",
+        "glyphs": 395,
+        "characters": 349,
+        "languages": {
+            "Latin": 316
         }
     },
     "sergamon": {

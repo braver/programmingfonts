@@ -45,6 +45,10 @@
 @font-face { font-family: "b612-mono"; font-weight: normal; font-style: italic; src: url("./resources/b612-mono/b612-mono-italic.woff2"); }
 @font-face { font-family: "b612-mono"; font-weight: bold; font-style: italic; src: url("./resources/b612-mono/b612-mono-bold-italic.woff2"); }
 @font-face { font-family: "bedstead"; font-weight: normal; font-style: normal; src: url("./resources/bedstead/bedstead.woff2"); }
+@font-face { font-family: "best-choice"; font-weight: normal; font-style: normal; src: url("./resources/best-choice/best-choice.woff2"); }
+@font-face { font-family: "best-choice"; font-weight: bold; font-style: normal; src: url("./resources/best-choice/best-choice-bold.woff2"); }
+@font-face { font-family: "best-choice"; font-weight: normal; font-style: italic; src: url("./resources/best-choice/best-choice-italic.woff2"); }
+@font-face { font-family: "best-choice"; font-weight: bold; font-style: italic; src: url("./resources/best-choice/best-choice-bold-italic.woff2"); }
 @font-face { font-family: "bigblue-terminal"; font-weight: normal; font-style: normal; src: url("./resources/bigblue-terminal/bigblue-terminal.woff2"); }
 @font-face { font-family: "binchotan-sharp"; font-weight: normal; font-style: normal; src: url("./resources/binchotan-sharp/binchotan-sharp.woff2"); }
 @font-face { font-family: "bitstream-vera"; font-weight: normal; font-style: normal; src: url("./resources/bitstream-vera/bitstream-vera.woff2"); }
@@ -61,6 +65,10 @@
 @font-face { font-family: "brass-mono"; font-weight: bold; font-style: italic; src: url("./resources/brass-mono/brass-mono-bold-italic.woff2"); }
 @font-face { font-family: "bront-dejavu"; font-weight: normal; font-style: normal; src: url("./resources/bront-dejavu/bront-dejavu.woff2"); }
 @font-face { font-family: "bront-ubuntu"; font-weight: normal; font-style: normal; src: url("./resources/bront-ubuntu/bront-ubuntu.woff2"); }
+@font-face { font-family: "calling-code"; font-weight: normal; font-style: normal; src: url("./resources/calling-code/calling-code.woff2"); }
+@font-face { font-family: "calling-code"; font-weight: bold; font-style: normal; src: url("./resources/calling-code/calling-code-bold.woff2"); }
+@font-face { font-family: "calling-code"; font-weight: normal; font-style: italic; src: url("./resources/calling-code/calling-code-italic.woff2"); }
+@font-face { font-family: "calling-code"; font-weight: bold; font-style: italic; src: url("./resources/calling-code/calling-code-bold-italic.woff2"); }
 @font-face { font-family: "camingocode"; font-weight: normal; font-style: normal; src: url("./resources/camingocode/camingocode.woff2"); }
 @font-face { font-family: "camingocode"; font-weight: bold; font-style: normal; src: url("./resources/camingocode/camingocode-bold.woff2"); }
 @font-face { font-family: "camingocode"; font-weight: normal; font-style: italic; src: url("./resources/camingocode/camingocode-italic.woff2"); }
@@ -84,6 +92,10 @@
 @font-face { font-family: "cm-unicode"; font-weight: normal; font-style: italic; src: url("./resources/cm-unicode/cm-unicode-italic.woff2"); }
 @font-face { font-family: "cm-unicode"; font-weight: bold; font-style: italic; src: url("./resources/cm-unicode/cm-unicode-bold-italic.woff2"); }
 @font-face { font-family: "code-new-roman"; font-weight: normal; font-style: normal; src: url("./resources/code-new-roman/code-new-roman.woff2"); }
+@font-face { font-family: "code-saver"; font-weight: normal; font-style: normal; src: url("./resources/code-saver/code-saver.woff2"); }
+@font-face { font-family: "code-saver"; font-weight: bold; font-style: normal; src: url("./resources/code-saver/code-saver-bold.woff2"); }
+@font-face { font-family: "code-saver"; font-weight: normal; font-style: italic; src: url("./resources/code-saver/code-saver-italic.woff2"); }
+@font-face { font-family: "code-saver"; font-weight: bold; font-style: italic; src: url("./resources/code-saver/code-saver-bold-italic.woff2"); }
 @font-face { font-family: "comic-mono"; font-weight: normal; font-style: normal; src: url("./resources/comic-mono/comic-mono.woff2"); }
 @font-face { font-family: "comic-mono"; font-weight: bold; font-style: normal; src: url("./resources/comic-mono/comic-mono-bold.woff2"); }
 @font-face { font-family: "comic-shanns"; font-weight: normal; font-style: normal; src: url("./resources/comic-shanns/comic-shanns.woff2"); }
@@ -124,6 +136,10 @@
 @font-face { font-family: "d2coding"; font-weight: normal; font-style: normal; src: url("./resources/d2coding/d2coding.woff2"); }
 @font-face { font-family: "d2coding"; font-weight: bold; font-style: normal; src: url("./resources/d2coding/d2coding-bold.woff2"); }
 @font-face { font-family: "daddytimemono"; font-weight: normal; font-style: normal; src: url("./resources/daddytimemono/daddytimemono.woff2"); }
+@font-face { font-family: "debugger"; font-weight: normal; font-style: normal; src: url("./resources/debugger/debugger.woff2"); }
+@font-face { font-family: "debugger"; font-weight: bold; font-style: normal; src: url("./resources/debugger/debugger-bold.woff2"); }
+@font-face { font-family: "debugger"; font-weight: normal; font-style: italic; src: url("./resources/debugger/debugger-italic.woff2"); }
+@font-face { font-family: "debugger"; font-weight: bold; font-style: italic; src: url("./resources/debugger/debugger-bold-italic.woff2"); }
 @font-face { font-family: "dejavu"; font-weight: normal; font-style: normal; src: url("./resources/dejavu/dejavu.woff2"); }
 @font-face { font-family: "dejavu"; font-weight: bold; font-style: normal; src: url("./resources/dejavu/dejavu-bold.woff2"); }
 @font-face { font-family: "dejavu"; font-weight: normal; font-style: italic; src: url("./resources/dejavu/dejavu-italic.woff2"); }
@@ -422,6 +438,10 @@
 @font-face { font-family: "scientifica"; font-weight: normal; font-style: normal; src: url("./resources/scientifica/scientifica.woff2"); }
 @font-face { font-family: "scientifica"; font-weight: bold; font-style: normal; src: url("./resources/scientifica/scientifica-bold.woff2"); }
 @font-face { font-family: "scientifica"; font-weight: normal; font-style: italic; src: url("./resources/scientifica/scientifica-italic.woff2"); }
+@font-face { font-family: "senpai-coder"; font-weight: normal; font-style: normal; src: url("./resources/senpai-coder/senpai-coder.woff2"); }
+@font-face { font-family: "senpai-coder"; font-weight: bold; font-style: normal; src: url("./resources/senpai-coder/senpai-coder-bold.woff2"); }
+@font-face { font-family: "senpai-coder"; font-weight: normal; font-style: italic; src: url("./resources/senpai-coder/senpai-coder-italic.woff2"); }
+@font-face { font-family: "senpai-coder"; font-weight: bold; font-style: italic; src: url("./resources/senpai-coder/senpai-coder-bold-italic.woff2"); }
 @font-face { font-family: "sergamon"; font-weight: normal; font-style: normal; src: url("./resources/sergamon/sergamon.woff2"); }
 @font-face { font-family: "serious-shanns"; font-weight: normal; font-style: normal; src: url("./resources/serious-shanns/serious-shanns.woff2"); }
 @font-face { font-family: "serious-shanns"; font-weight: bold; font-style: normal; src: url("./resources/serious-shanns/serious-shanns-bold.woff2"); }

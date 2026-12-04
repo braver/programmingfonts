@@ -378,10 +378,11 @@
         "website": "https://www.monospacedfonts.com/",
         "year": 2021,
         "zerostyle": "dotted",
-        "glyphs": 418,
-        "characters": 352,
+        "glyphs": 779,
+        "characters": 659,
         "languages": {
-            "Latin": 316
+            "Latin": 333,
+            "Cyrillic": 16
         }
     },
     "bigblue-terminal": {
@@ -589,10 +590,10 @@
         "website": "https://www.monospacedfonts.com/",
         "year": 2017,
         "zerostyle": "dotted",
-        "glyphs": 412,
-        "characters": 344,
+        "glyphs": 496,
+        "characters": 452,
         "languages": {
-            "Latin": 316
+            "Latin": 309
         }
     },
     "camingocode": {
@@ -778,10 +779,10 @@
         "website": "https://www.monospacedfonts.com/",
         "year": 2018,
         "zerostyle": "slashed",
-        "glyphs": 413,
-        "characters": 347,
+        "glyphs": 534,
+        "characters": 457,
         "languages": {
-            "Latin": 314
+            "Latin": 309
         }
     },
     "comic-mono": {
@@ -1156,10 +1157,10 @@
         "website": "https://www.monospacedfonts.com/",
         "year": 2022,
         "zerostyle": "slashed",
-        "glyphs": 395,
-        "characters": 349,
+        "glyphs": 507,
+        "characters": 459,
         "languages": {
-            "Latin": 316
+            "Latin": 309
         }
     },
     "dejavu": {
@@ -3982,10 +3983,10 @@
         "website": "https://www.monospacedfonts.com/",
         "year": 2022,
         "zerostyle": "slashed",
-        "glyphs": 395,
-        "characters": 349,
+        "glyphs": 507,
+        "characters": 459,
         "languages": {
-            "Latin": 316
+            "Latin": 309
         }
     },
     "sergamon": {

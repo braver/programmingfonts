@@ -15,7 +15,7 @@ stylesheet:
 	cd tools && .venv/bin/python stylesheet.py > ../fonts/stylesheet.css
 
 list:
-	cd tools && .venv/bin/python listing.py
+	@ cd tools && .venv/bin/python listing.py
 
 serve:
 	open "http://localhost:8000"

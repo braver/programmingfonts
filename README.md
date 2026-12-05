@@ -229,6 +229,7 @@ Similarly, we won't add open source (typically Iosevka-based) fonts that are mea
 - [Iosevka Slab Extended](http://be5invis.github.io/Iosevka/) _SIL OFL_ ([view](https://www.programmingfonts.org/#iosevka-slab-extended))
 - [JetBrains Mono](https://www.jetbrains.com/lp/mono/) _SIL OFL_ ([view](https://www.programmingfonts.org/#jetbrainsmono))
 - [JuliaMono](https://juliamono.netlify.app) _SIL OFL_ ([view](https://www.programmingfonts.org/#julia-mono))
+- [Kibernetyk Mono](https://pavlokilko.github.io/KibernetykMono/) _SIL OFL_ ([view](https://www.programmingfonts.org/#kibernetyk))
 - [Latin Modern Mono](http://www.gust.org.pl/gust/projects/e-foundry/latin-modern) _GUST font license_ ([view](https://www.programmingfonts.org/#latin-modern))
 - [League Mono](https://www.tylerfinck.com/leaguemono/) _SIL OFL_ ([view](https://www.programmingfonts.org/#league))
 - [Lekton](http://www.fontsquirrel.com/fonts/lekton) _SIL OFL_ ([view](https://www.programmingfonts.org/#lekton))

@@ -361,7 +361,7 @@
     "best-choice": {
         "added": "2026-12-03",
         "author": "Ryoichi Tsunekawa",
-        "description": "Best Choice is a next-generation monospaced font family designed specifically for development, programming, coding, and tabular layouts.",
+        "description": "A next-generation monospaced font family designed specifically for development, programming, coding, and tabular layouts.",
         "license": "commercial",
         "ligatures": false,
         "name": "Best Choice",
@@ -575,7 +575,7 @@
     "calling-code": {
         "added": "2026-12-03",
         "author": "Ryoichi Tsunekawa",
-        "description": "Calling Code is a versatile and stylish monospaced font designed for coding and tabular layouts. It brings a refreshing touch to the traditionally rigid world of monospaced typefaces.",
+        "description": "A versatile and stylish monospaced font designed for coding and tabular layouts. It brings a refreshing touch to the traditionally rigid world of monospaced typefaces.",
         "license": "commercial",
         "ligatures": false,
         "name": "Calling Code",
@@ -762,7 +762,7 @@
     "code-saver": {
         "added": "2026-12-03",
         "author": "Ryoichi Tsunekawa",
-        "description": "Code Saver is a modern monospaced font family designed specifically for coding and tabular layouts, combining clarity, efficiency, and fresh design sensitivity.",
+        "description": "A modern monospaced font family designed specifically for coding and tabular layouts, combining clarity, efficiency, and fresh design sensitivity.",
         "license": "commercial",
         "ligatures": false,
         "name": "Code Saver",
@@ -3966,12 +3966,12 @@
     "senpai-coder": {
         "added": "2026-12-03",
         "author": "Ryoichi Tsunekawa",
-        "description": "Senpai Coder is a typewriter-inspired monospaced font family designed specifically for development, programming, coding, and tabular layouts.",
+        "description": "A typewriter-inspired monospaced font family designed specifically for development, programming, coding, and tabular layouts.",
         "license": "commercial",
         "ligatures": false,
         "name": "Senpai Coder",
         "rendering": "vector",
-        "style": "sans",
+        "style": "serif",
         "variants": [
             "regular",
             "italic",
@@ -4156,7 +4156,7 @@
     "sometype-mono": {
         "added": "2019-05-25",
         "author": "Ryoichi Tsunekawa",
-        "description": "Sometype Mono is a monospaced font family for coding and tabular layout. Consists of 6 styles so far.",
+        "description": "A monospaced font family for coding and tabular layout. Consists of 6 styles so far.",
         "license": "SIL OFL",
         "ligatures": false,
         "name": "Sometype Mono",

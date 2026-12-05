@@ -17,11 +17,20 @@ parser = argparse.ArgumentParser(prog='FontInfo')
 parser.add_argument('--name')
 args = parser.parse_args()
 
-# monolisa doesn't have files in this repo
-# to run the script on these ensure the real font file is at the correct path
-# then run with the --name argument
-skip = ['monolisa']
+# Commercial fonts, like monolisa and those from Dharma Type (PR #248),
+# so their (full) files are not in this repository.
+# To run the script on these ensure the real font file is at the correct path
+# then run with the --name argument.
+skip = [
+    'monolisa',
+    'best-choice',
+    'calling-code',
+    'code-saver',
+    'debugger',
+    'senpai-coder'
+]
 
+# languages per script, according to hyperglot
 lang_count = {
     'Arabic': 48,
     'Armenian': 2,

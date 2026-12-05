@@ -213,9 +213,6 @@ small {
         color: var(--ink-black);
         text-decoration: underline;
     }
-    p {
-        line-height: 17px;
-    }
     p:empty {
         display: none;
     }

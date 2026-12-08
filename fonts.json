@@ -3305,14 +3305,16 @@
         "name": "Nordwand Mono",
         "rendering": "vector",
         "style": "sans",
-        "variants": "8 weights from thin to bold, all with italics.",
-        "website": "https://github.com/tywr/Nordwand-Mono",
+        "variants": "9 weights from thin to bold, all with italics.",
+        "website": "https://tywr.github.io/Nordwand-Mono/",
         "year": 2026,
         "zerostyle": "dotted",
-        "glyphs": 193,
-        "characters": 177,
+        "glyphs": 1127,
+        "characters": 986,
         "languages": {
-            "Latin": 216
+            "Latin": 456,
+            "Cyrillic": 25,
+            "Greek": 1
         }
     },
     "notcouriersans": {

@@ -81,6 +81,8 @@
 @font-face { font-family: "cascadia-code"; font-weight: bold; font-style: normal; src: url("./resources/cascadia-code/cascadia-code-bold.woff2"); }
 @font-face { font-family: "cascadia-code"; font-weight: normal; font-style: italic; src: url("./resources/cascadia-code/cascadia-code-italic.woff2"); }
 @font-face { font-family: "cascadia-code"; font-weight: bold; font-style: italic; src: url("./resources/cascadia-code/cascadia-code-bold-italic.woff2"); }
+@font-face { font-family: "casclairedia-code"; font-weight: normal; font-style: normal; src: url("./resources/casclairedia-code/casclairedia-code.woff2"); }
+@font-face { font-family: "casclairedia-code"; font-weight: bold; font-style: normal; src: url("./resources/casclairedia-code/casclairedia-code-bold.woff2"); }
 @font-face { font-family: "chivo"; font-weight: normal; font-style: normal; src: url("./resources/chivo/chivo.woff2"); }
 @font-face { font-family: "chivo"; font-weight: bold; font-style: normal; src: url("./resources/chivo/chivo-bold.woff2"); }
 @font-face { font-family: "chivo"; font-weight: normal; font-style: italic; src: url("./resources/chivo/chivo-italic.woff2"); }

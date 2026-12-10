@@ -663,6 +663,21 @@
             "Greek": 2
         }
     },
+    "casclairedia-code": {
+        "added": "2026-12-10",
+        "author": "Aaron Bell (Cascadia Code); Claire CJS (Casclairedia Code)",
+        "description": "A monospaced Cascadia Code derivative that keeps double and triple asterisks level without turning off other programming ligatures.",
+        "license": "SIL OFL",
+        "ligatures": true,
+        "name": "Casclairedia Code",
+        "rendering": "vector",
+        "style": "sans",
+        "variants": ["regular", "bold"],
+        "website": "https://github.com/ClaireCJS/clairecjs_bat/tree/main/BAT-and-UTIL-files-1/Casclairedia_Code",
+        "year": 2026,
+        "glyphs": 1780,
+        "characters": 1483
+    },
     "chivo": {
         "author": "Héctor Gatti & Omnibus-Type Team",
         "description": "Chivo (‘goat’ in Spanish) is the first Omnibus-Type neo-grotesque typeface family.",

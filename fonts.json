@@ -212,6 +212,32 @@
         },
         "huge": true
     },
+    "arboryx-mono": {
+        "added": "2026-12-13",
+        "author": "The Arboryx Project Authors",
+        "description": "A monospaced serif typeface for code and terminals, with a slashed zero and box-drawing characters.",
+        "license": "SIL OFL",
+        "ligatures": false,
+        "name": "Arboryx Mono",
+        "rendering": "vector",
+        "style": "serif",
+        "variants": [
+            "regular",
+            "italic",
+            "bold",
+            "bold-italic"
+        ],
+        "website": "https://github.com/wmarklloyd/arboryx",
+        "year": 2026,
+        "zerostyle": "slashed",
+        "glyphs": 2343,
+        "characters": 1801,
+        "languages": {
+            "Latin": 546,
+            "Cyrillic": 28,
+            "Greek": 2
+        }
+    },
     "atkinson-hyperlegible": {
         "added": "2025-02-18",
         "author": "Braille Institute",

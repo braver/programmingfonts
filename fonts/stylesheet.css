@@ -25,6 +25,10 @@
 @font-face { font-family: "aporetic-serif"; font-weight: bold; font-style: normal; src: url("./resources/aporetic-serif/aporetic-serif-bold.woff2"); }
 @font-face { font-family: "aporetic-serif"; font-weight: normal; font-style: italic; src: url("./resources/aporetic-serif/aporetic-serif-italic.woff2"); }
 @font-face { font-family: "aporetic-serif"; font-weight: bold; font-style: italic; src: url("./resources/aporetic-serif/aporetic-serif-bold-italic.woff2"); }
+@font-face { font-family: "arboryx-mono"; font-weight: normal; font-style: normal; src: url("./resources/arboryx-mono/arboryx-mono.woff2"); }
+@font-face { font-family: "arboryx-mono"; font-weight: bold; font-style: normal; src: url("./resources/arboryx-mono/arboryx-mono-bold.woff2"); }
+@font-face { font-family: "arboryx-mono"; font-weight: normal; font-style: italic; src: url("./resources/arboryx-mono/arboryx-mono-italic.woff2"); }
+@font-face { font-family: "arboryx-mono"; font-weight: bold; font-style: italic; src: url("./resources/arboryx-mono/arboryx-mono-bold-italic.woff2"); }
 @font-face { font-family: "atkinson-hyperlegible"; font-weight: normal; font-style: normal; src: url("./resources/atkinson-hyperlegible/atkinson-hyperlegible.woff2"); }
 @font-face { font-family: "atkinson-hyperlegible"; font-weight: bold; font-style: normal; src: url("./resources/atkinson-hyperlegible/atkinson-hyperlegible-bold.woff2"); }
 @font-face { font-family: "atkinson-hyperlegible"; font-weight: normal; font-style: italic; src: url("./resources/atkinson-hyperlegible/atkinson-hyperlegible-italic.woff2"); }

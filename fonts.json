@@ -3078,7 +3078,7 @@
     "monofoki": {
         "added": "2022-07-02",
         "author": "Marvin Dostal",
-        "description": "Fork of Mononoki.",
+        "description": "A fork of Mononoki where various glyphs and their dependencies were modified.",
         "license": "SIL OFL",
         "ligatures": false,
         "name": "Monofoki",
@@ -3179,11 +3179,12 @@
         "website": "https://github.com/madmalik/mononoki",
         "year": 2013,
         "zerostyle": "slashed",
-        "glyphs": 696,
-        "characters": 671,
+        "glyphs": 932,
+        "characters": 921,
         "languages": {
-            "Latin": 260,
-            "Cyrillic": 7
+            "Latin": 288,
+            "Cyrillic": 7,
+            "Greek": 1
         }
     },
     "myna": {

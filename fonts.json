@@ -214,7 +214,7 @@
     },
     "arboryx-mono": {
         "added": "2026-12-13",
-        "author": "The Arboryx Project Authors",
+        "author": "Mark Lloyd",
         "description": "A monospaced serif typeface for code and terminals, with a slashed zero and box-drawing characters.",
         "license": "SIL OFL",
         "ligatures": false,

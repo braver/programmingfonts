@@ -4751,5 +4751,25 @@
         "languages": {
             "Latin": 106
         }
+    },
+    "kirinagi-mono-sc": {
+        "added": "2026-12-18",
+        "author": "Kissshot-2003",
+        "description": "A monospaced neo-grotesque programming font for Chinese: Iosevka Latin paired with geometric Han glyphs derived from Glow Sans SC, covering all 8,105 characters of the Table of General Standard Chinese Characters.",
+        "license": "SIL OFL",
+        "ligatures": false,
+        "name": "Kirinagi Mono SC",
+        "rendering": "vector",
+        "style": "sans",
+        "variants": [
+            "regular",
+            "bold"
+        ],
+        "website": "https://github.com/Kissshot-2003/kirinagi-mono-sc",
+        "year": 2026,
+        "zerostyle": "dotted",
+        "glyphs": 57433,
+        "characters": 16027,
+        "huge": true
     }
 }
